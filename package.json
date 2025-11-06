@@ -1,7 +1,8 @@
 {
   "name": "container_set",
   "version": "1.0.0",
-  "main": ".index.js",
+  "main": ".eslint.config.js",
+  "type": "module",
   "scripts": {
     "start": "webpack serve --mode development",
     "build": "webpack --mode production",
@@ -32,8 +33,9 @@
     "@types/jest": "^30.0.0",
     "babel-loader": "^10.0.0",
     "css-loader": "^7.1.2",
-    "eslint": "^9.33.0",
-    "eslint-plugin-jest": "^29.0.1",
+    "eslint": "^9.29.0",
+    "eslint-plugin-jest": "^28.13.1",
+    "globals": "^16.2.0",
     "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.4",
     "jest": "^30.0.5",
@@ -41,5 +43,9 @@
     "webpack": "^5.101.3",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "@eslint/migrate-config": "^1.5.1",
+    "core-js": "^3.46.0"
   }
 }
